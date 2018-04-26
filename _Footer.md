@@ -1,0 +1,1 @@
+_Sauf indication contraire dans le wiki ou dans les sources, le code est sous licence [GNU GPLv3](https://www.gnu.org/licenses/gpl.html). Le contenu de ce wiki est sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode)._
